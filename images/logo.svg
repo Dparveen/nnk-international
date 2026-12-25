@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 60" role="img" aria-label="NNK International">
+  <rect width="118" height="60" rx="6" fill="#d81f26"/>
+  <text x="11" y="43" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="800" font-size="36" fill="#fff" textLength="70" lengthAdjust="spacingAndGlyphs">NNK</text>
+  <path d="M103 9 87 33h9l-4 18 17-25h-9z" fill="#fff"/>
+  <text x="132" y="34" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="24" fill="#1b1d21" textLength="196" lengthAdjust="spacingAndGlyphs">INTERNATIONAL</text>
+  <rect x="132" y="44" width="196" height="3" fill="#d81f26"/>
+</svg>
